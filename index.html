@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- This makes the game work well on phones too! -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Geometry Dash Clone - Stereo Madness</title>
+
+  <style>
+    /*
+      CSS = How things LOOK
+      We're making the game FULLSCREEN now!
+    */
+
+    * {
+      /* Remove default spacing browsers add */
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      /* Make body fill the ENTIRE screen */
+      width: 100%;
+      height: 100%;
+
+      /* Dark background like the real game */
+      background-color: #0a0a1a;
+
+      /* Hide scrollbars */
+      overflow: hidden;
+    }
+
+    #game-canvas {
+      /* FULLSCREEN - fill entire window! */
+      display: block;
+      width: 100vw;   /* 100% of viewport width */
+      height: 100vh;  /* 100% of viewport height */
+
+      /* Remove any border for true fullscreen */
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    The <canvas> is like a blank piece of paper
+    We'll draw our game on it using JavaScript!
+  -->
+  <canvas id="game-canvas"></canvas>
+
+  <!--
+    This loads our game code
+    "type=module" lets us use modern JavaScript features
+  -->
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
